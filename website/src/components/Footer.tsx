@@ -5,6 +5,7 @@
 import React from 'react'
 import { NavLink } from 'react-router-dom'
 import { Phone, Mail, MapPin, ShieldCheck, ArrowRight } from 'lucide-react'
+import { SERVICES_DATA } from '../data/servicesData'
 
 export function Footer() {
   return (
@@ -22,16 +23,17 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Col 2: Navigation */}
+          {/* Col 2: Services */}
           <div>
-            <h4 className="footer-title-nets">Navigation</h4>
+            <h4 className="footer-title-nets">Services</h4>
             <ul className="footer-links-nets">
-              <li><NavLink to="/" className="footer-link-nets">Home</NavLink></li>
+              {SERVICES_DATA.map((service) => (
+                <li key={service.slug}>
+                  <NavLink to={service.route} className="footer-link-nets">{service.title}</NavLink>
+                </li>
+              ))}
+              <li><NavLink to="/courses" className="footer-link-nets">All Programs</NavLink></li>
               <li><NavLink to="/about" className="footer-link-nets">About Us</NavLink></li>
-              <li><NavLink to="/courses" className="footer-link-nets">All Courses</NavLink></li>
-              <li><NavLink to="/instructors" className="footer-link-nets">Instructors</NavLink></li>
-              <li><NavLink to="/pricing" className="footer-link-nets">Pricing Plans</NavLink></li>
-              <li><NavLink to="/contact" className="footer-link-nets">Contact Support</NavLink></li>
             </ul>
           </div>
 

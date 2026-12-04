@@ -8,10 +8,11 @@ import { Header } from './components/Header'
 import { Footer } from './components/Footer'
 import { HomePage } from './pages/HomePage'
 import { CoursesPage } from './pages/CoursesPage'
-import { InstructorsPage } from './pages/InstructorsPage'
 import { AboutPage } from './pages/AboutPage'
-import { PricingPage } from './pages/PricingPage'
 import { ContactPage } from './pages/ContactPage'
+import { ServicesPage } from './pages/ServicesPage'
+import { ServicePage } from './pages/ServicePage'
+import { SERVICES_DATA } from './data/servicesData'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -30,10 +31,12 @@ function MainLayout() {
           <Route path="/" element={<HomePage />} />
           <Route path="/home" element={<HomePage />} />
           <Route path="/courses" element={<CoursesPage />} />
-          <Route path="/instructors" element={<InstructorsPage />} />
           <Route path="/about" element={<AboutPage />} />
-          <Route path="/pricing" element={<PricingPage />} />
+          <Route path="/services" element={<ServicesPage />} />
           <Route path="/contact" element={<ContactPage />} />
+          {SERVICES_DATA.map((service) => (
+            <Route key={service.slug} path={service.route} element={<ServicePage service={service} />} />
+          ))}
           <Route path="*" element={<HomePage />} />
         </Routes>
       </main>

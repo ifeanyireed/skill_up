@@ -2,17 +2,26 @@
 // SkillUp Academy Website — Contact Page (NETS Swiss Enterprise Design System)
 // Source UI Design System: ~/Downloads/nets-logistics/frontend
 // ============================================================================
-import React, { useState } from 'react'
+import React, { useState, useEffect } from 'react'
+import { useLocation } from 'react-router-dom'
 import { Phone, Mail, MapPin, Send, CheckCircle2, Building2 } from 'lucide-react'
 
 export function ContactPage() {
+  const location = useLocation()
+  const preselectedProgram = (location.state as { program?: string } | null)?.program
   const [submitted, setSubmitted] = useState(false)
   const [fullName, setFullName] = useState('')
   const [email, setEmail] = useState('')
   const [phone, setPhone] = useState('')
   const [center, setCenter] = useState('Festac CBT Centre')
-  const [program, setProgram] = useState('Data Analytics')
+  const [program, setProgram] = useState(preselectedProgram || 'Data Analytics')
   const [message, setMessage] = useState('')
+
+  useEffect(() => {
+    if (preselectedProgram) {
+      setProgram(preselectedProgram)
+    }
+  }, [preselectedProgram])
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()

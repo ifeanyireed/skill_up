@@ -146,40 +146,55 @@ export function HomePage() {
             </div>
 
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem' }}>
-              <div className="card-nets" style={{ borderLeft: '3px solid var(--color-nets-navy)' }}>
+              <NavLink to="/services/digital-skills" className="card-nets" style={{ borderLeft: '3px solid var(--color-nets-navy)', textDecoration: 'none', display: 'block' }}>
                 <h3 style={{ fontSize: '1.125rem', fontWeight: 600, color: 'var(--color-nets-text)', marginBottom: '0.5rem' }}>Digital Skills Academy</h3>
-                <p style={{ fontSize: '0.875rem', color: 'var(--color-nets-text-2)' }}>
+                <p style={{ fontSize: '0.875rem', color: 'var(--color-nets-text-2)', marginBottom: '0.75rem' }}>
                   Practical, instructor-led training across high-demand digital and technology disciplines.
                 </p>
-              </div>
+                <span style={{ fontSize: '0.8125rem', fontWeight: 600, color: 'var(--color-nets-navy)', display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
+                  Explore Service <ArrowRight size={13} />
+                </span>
+              </NavLink>
 
-              <div className="card-nets" style={{ borderLeft: '3px solid var(--color-nets-navy)' }}>
+              <NavLink to="/services/corporate-learning" className="card-nets" style={{ borderLeft: '3px solid var(--color-nets-navy)', textDecoration: 'none', display: 'block' }}>
                 <h3 style={{ fontSize: '1.125rem', fontWeight: 600, color: 'var(--color-nets-text)', marginBottom: '0.5rem' }}>Corporate Learning & Workforce Development</h3>
-                <p style={{ fontSize: '0.875rem', color: 'var(--color-nets-text-2)' }}>
+                <p style={{ fontSize: '0.875rem', color: 'var(--color-nets-text-2)', marginBottom: '0.75rem' }}>
                   Customized corporate learning delivered on-site, virtually, or through hybrid models.
                 </p>
-              </div>
+                <span style={{ fontSize: '0.8125rem', fontWeight: 600, color: 'var(--color-nets-navy)', display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
+                  Explore Service <ArrowRight size={13} />
+                </span>
+              </NavLink>
 
-              <div className="card-nets" style={{ borderLeft: '3px solid var(--color-nets-navy)' }}>
+              <NavLink to="/services/certification-prep" className="card-nets" style={{ borderLeft: '3px solid var(--color-nets-navy)', textDecoration: 'none', display: 'block' }}>
                 <h3 style={{ fontSize: '1.125rem', fontWeight: 600, color: 'var(--color-nets-text)', marginBottom: '0.5rem' }}>Professional Certification Preparation</h3>
-                <p style={{ fontSize: '0.875rem', color: 'var(--color-nets-text-2)' }}>
+                <p style={{ fontSize: '0.875rem', color: 'var(--color-nets-text-2)', marginBottom: '0.75rem' }}>
                   Preparation for globally recognized certifications that validate skills and improve employability.
                 </p>
-              </div>
+                <span style={{ fontSize: '0.8125rem', fontWeight: 600, color: 'var(--color-nets-navy)', display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
+                  Explore Service <ArrowRight size={13} />
+                </span>
+              </NavLink>
 
-              <div className="card-nets" style={{ borderLeft: '3px solid var(--color-nets-red)' }}>
+              <NavLink to="/services/cbt-services" className="card-nets" style={{ borderLeft: '3px solid var(--color-nets-red)', textDecoration: 'none', display: 'block' }}>
                 <h3 style={{ fontSize: '1.125rem', fontWeight: 600, color: 'var(--color-nets-text)', marginBottom: '0.5rem' }}>Computer-Based Testing (CBT) Services</h3>
-                <p style={{ fontSize: '0.875rem', color: 'var(--color-nets-text-2)' }}>
+                <p style={{ fontSize: '0.875rem', color: 'var(--color-nets-text-2)', marginBottom: '0.75rem' }}>
                   A modern, secure testing centre meeting international standards for exams and assessments.
                 </p>
-              </div>
+                <span style={{ fontSize: '0.8125rem', fontWeight: 600, color: 'var(--color-nets-red)', display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
+                  Explore Service <ArrowRight size={13} />
+                </span>
+              </NavLink>
 
-              <div className="card-nets" style={{ gridColumn: '1 / -1', borderLeft: '3px solid var(--color-nets-navy)' }}>
+              <NavLink to="/services/it-outsourcing" className="card-nets" style={{ gridColumn: '1 / -1', borderLeft: '3px solid var(--color-nets-navy)', textDecoration: 'none', display: 'block' }}>
                 <h3 style={{ fontSize: '1.125rem', fontWeight: 600, color: 'var(--color-nets-text)', marginBottom: '0.5rem' }}>IT Outsourcing & Technology Talent Solutions</h3>
-                <p style={{ fontSize: '0.875rem', color: 'var(--color-nets-text-2)' }}>
+                <p style={{ fontSize: '0.875rem', color: 'var(--color-nets-text-2)', marginBottom: '0.75rem' }}>
                   We identify, train, assess, match, and support vetted IT professionals across IT support, data analytics, software development, ERP, cloud, and cybersecurity.
                 </p>
-              </div>
+                <span style={{ fontSize: '0.8125rem', fontWeight: 600, color: 'var(--color-nets-navy)', display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
+                  Explore Service <ArrowRight size={13} />
+                </span>
+              </NavLink>
             </div>
           </div>
         </div>
