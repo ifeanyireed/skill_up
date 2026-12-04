@@ -20,7 +20,7 @@ export function HomePage() {
   return (
     <div>
       {/* ── 1. HERO SECTION (Editorial Enterprise Dark Navy) ── */}
-      <section className="section-py-lg" style={{ background: 'linear-gradient(135deg, #0D1060 0%, #1A1FA8 100%)', color: '#FFFFFF', position: 'relative', overflow: 'hidden' }}>
+      <section className="section-py-lg" style={{ background: "linear-gradient(135deg, rgba(13, 16, 96, 0.88) 0%, rgba(26, 31, 168, 0.78) 100%), url('/cbt-centre.jpeg') center/cover no-repeat", color: '#FFFFFF', position: 'relative', overflow: 'hidden' }}>
         <div className="container-nets">
           <div style={{ display: 'grid', gridTemplateColumns: '1.15fr 1fr', gap: '3.5rem', alignItems: 'center' }}>
             <div>
