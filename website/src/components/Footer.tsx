@@ -4,7 +4,7 @@
 // ============================================================================
 import React from 'react'
 import { NavLink } from 'react-router-dom'
-import { Phone, Mail, MapPin, ShieldCheck, ArrowRight, Puzzle } from 'lucide-react'
+import { Phone, Mail, MapPin, ShieldCheck, ArrowRight } from 'lucide-react'
 
 export function Footer() {
   return (
@@ -15,7 +15,7 @@ export function Footer() {
           <div>
             <img src="/logo.avif" alt="SkillUp Academy" className="logo-nets-img" style={{ marginBottom: '1.25rem', filter: 'brightness(0) invert(1)' }} />
             <p style={{ fontSize: '0.9375rem', color: 'rgba(255, 255, 255, 0.75)', maxWidth: '320px', marginBottom: '1.25rem' }}>
-              SkillUp Academy provides practical, beginner-to-advanced tech, design, and digital skills education across our Raji Rasaki Centre and CBT Centre.
+              SkillUp Academy equips individuals, professionals, businesses, and educational institutions with practical digital skills, certifications, secure CBT services, and IT talent solutions.
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: '#16A34A', fontSize: '0.875rem', fontWeight: 600 }}>
               <ShieldCheck size={16} /> Accredited CBT Learning Hub
@@ -32,7 +32,6 @@ export function Footer() {
               <li><NavLink to="/instructors" className="footer-link-nets">Instructors</NavLink></li>
               <li><NavLink to="/pricing" className="footer-link-nets">Pricing Plans</NavLink></li>
               <li><NavLink to="/contact" className="footer-link-nets">Contact Support</NavLink></li>
-              <li><NavLink to="/puzzlepro" className="footer-link-nets" style={{ color: '#FBBF24' }}>PuzzlePro Coding</NavLink></li>
             </ul>
           </div>
 
@@ -47,9 +46,9 @@ export function Footer() {
                 </div>
               </li>
               <li style={{ fontSize: '0.875rem', marginTop: '0.75rem' }}>
-                <strong style={{ color: '#fff' }}>2. CBT Centre Complex</strong>
+                <strong style={{ color: '#fff' }}>2. Festac CBT Centre</strong>
                 <div style={{ fontSize: '0.8125rem', color: 'rgba(255,255,255,0.6)', display: 'flex', alignItems: 'center', gap: '4px', marginTop: '2px' }}>
-                  <MapPin size={13} /> CBT Training Complex
+                  <MapPin size={13} /> House 32, 2nd Avenue, Festac Town, Lagos
                 </div>
               </li>
             </ul>
@@ -61,11 +60,11 @@ export function Footer() {
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', fontSize: '0.875rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                 <Phone size={15} color="var(--color-nets-red)" />
-                <span>+1 (555) 019-2831</span>
+                <span>+234 903 974 2154</span>
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                 <Mail size={15} color="var(--color-nets-red)" />
-                <span>hello@skilluplearningacademy.com</span>
+                <span>bdm@skilluplearningacademy.com</span>
               </div>
               <a
                 href="https://kids.skilluplearningacademy.com"
@@ -76,13 +75,6 @@ export function Footer() {
               >
                 Kid's Portal <ArrowRight size={13} />
               </a>
-              <NavLink
-                to="/puzzlepro"
-                className="btn-nets btn-nets-outline-white"
-                style={{ fontSize: '0.8125rem', padding: '0.5rem', marginTop: '0.25rem', borderColor: 'rgba(251,191,36,0.6)', color: '#FBBF24' }}
-              >
-                <Puzzle size={13} /> PuzzlePro <ArrowRight size={13} />
-              </NavLink>
             </div>
           </div>
         </div>

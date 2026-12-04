@@ -10,8 +10,8 @@ export function ContactPage() {
   const [fullName, setFullName] = useState('')
   const [email, setEmail] = useState('')
   const [phone, setPhone] = useState('')
-  const [center, setCenter] = useState('Raji Rasaki Centre')
-  const [program, setProgram] = useState('Fullstack Web Development')
+  const [center, setCenter] = useState('Festac CBT Centre')
+  const [program, setProgram] = useState('Data Analytics')
   const [message, setMessage] = useState('')
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -30,7 +30,7 @@ export function ContactPage() {
           <div className="overline-dark" style={{ justifyContent: 'center' }}>GET IN TOUCH</div>
           <h1 className="text-d2" style={{ color: '#FFFFFF', marginBottom: '1rem' }}>Contact SkillUp Academy</h1>
           <p style={{ fontSize: '1.0625rem', color: 'rgba(255, 255, 255, 0.85)' }}>
-            Get in touch with SkillUp Academy to ask about courses, enrollment, or career advice. We're here to help you upgrade your skills and future.
+            Connect with SkillUp Academy for Digital Skills programs, Corporate Learning & Workforce Development, Professional Certification Prep, or Computer-Based Testing (CBT) Services.
           </p>
         </div>
       </section>
@@ -58,24 +58,24 @@ export function ContactPage() {
               {/* Center 2 Card */}
               <div className="card-nets" style={{ marginBottom: '2rem', borderLeft: '4px solid var(--color-nets-red)' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '1rem', fontWeight: 600, color: 'var(--color-nets-text)' }}>
-                  <Building2 size={18} color="var(--color-nets-red)" /> 2. Festac Centre
+                  <Building2 size={18} color="var(--color-nets-red)" /> 2. Festac CBT Centre
                 </div>
                 <div style={{ fontSize: '0.875rem', color: 'var(--color-nets-text-2)', marginTop: '0.5rem', display: 'flex', alignItems: 'center', gap: '6px' }}>
-                  <MapPin size={14} /> CBT Training Complex, Main Gate
+                  <MapPin size={14} /> House 32, 2nd Avenue, Festac Town, Lagos, Nigeria
                 </div>
                 <div style={{ fontSize: '0.8125rem', color: 'var(--color-nets-text-2)', marginTop: '0.375rem' }}>
-                  Open Monday – Saturday: 8:00 AM – 8:00 PM
+                  Open Monday – Saturday: 8:00 AM – 6:00 PM
                 </div>
               </div>
 
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', fontSize: '0.9375rem', color: 'var(--color-nets-text)' }}>
                   <Phone size={18} color="var(--color-nets-red)" />
-                  <span>+1 (555) 019-2831 / +1 (555) 234-8901</span>
+                  <span>+234 903 974 2154, +234 913 938 6220</span>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', fontSize: '0.9375rem', color: 'var(--color-nets-text)' }}>
                   <Mail size={18} color="var(--color-nets-red)" />
-                  <span>hello@skilluplearningacademy.com</span>
+                  <span>bdm@skilluplearningacademy.com</span>
                 </div>
               </div>
             </div>
@@ -104,7 +104,7 @@ export function ContactPage() {
                     <input
                       type="text"
                       required
-                      placeholder="e.g. Sarah Vance"
+                      placeholder="e.g. Tunde Adebayo"
                       value={fullName}
                       onChange={(e) => setFullName(e.target.value)}
                       style={{
@@ -150,7 +150,7 @@ export function ContactPage() {
                       </label>
                       <input
                         type="tel"
-                        placeholder="+1 (555) 000-0000"
+                        placeholder="+234 903 000 0000"
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
                         style={{
@@ -187,13 +187,13 @@ export function ContactPage() {
                         }}
                       >
                         <option value="Raji Rasaki Centre">1. Raji Rasaki Centre</option>
-                        <option value="Festac Centre">2. Festac Centre</option>
+                        <option value="Festac CBT Centre">2. Festac CBT Centre</option>
                       </select>
                     </div>
 
                     <div>
                       <label style={{ display: 'block', fontSize: '0.8125rem', fontWeight: 600, color: 'var(--color-nets-text-2)', marginBottom: '4px' }}>
-                        Program of Interest
+                        Program or Service of Interest
                       </label>
                       <select
                         value={program}
@@ -209,11 +209,19 @@ export function ContactPage() {
                           outline: 'none'
                         }}
                       >
-                        <option value="Fullstack Web Development">Fullstack Web Development</option>
-                        <option value="UI/UX & Product Design">UI/UX & Product Design</option>
-                        <option value="Python & Data Analytics">Python & Data Analytics</option>
-                        <option value="Cyber Security">Cyber Security</option>
-                        <option value="Junior Tech Academy">Junior Tech Academy (Kids/Teens)</option>
+                        <option value="Data Analytics">Data Analytics</option>
+                        <option value="Cybersecurity">Cybersecurity</option>
+                        <option value="AI and Robotics">AI and Robotics</option>
+                        <option value="Web Development">Web Development</option>
+                        <option value="MS Office Productivity / Basic IT">MS Office Productivity / Basic IT</option>
+                        <option value="UI/UX Design">UI/UX Design</option>
+                        <option value="Graphic Design">Graphic Design</option>
+                        <option value="Digital Marketing">Digital Marketing</option>
+                        <option value="Project Management">Project Management</option>
+                        <option value="Corporate Learning & Workforce Development">Corporate Learning & Workforce Development</option>
+                        <option value="IT Outsourcing & Technology Talent Solutions">IT Outsourcing & Technology Talent Solutions</option>
+                        <option value="Professional Certification Preparation">Professional Certification Preparation</option>
+                        <option value="Computer-Based Testing (CBT) Services">Computer-Based Testing (CBT) Services</option>
                       </select>
                     </div>
                   </div>

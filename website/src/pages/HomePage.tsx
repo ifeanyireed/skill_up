@@ -5,7 +5,7 @@
 // ============================================================================
 import React, { useState } from 'react'
 import { NavLink } from 'react-router-dom'
-import { ArrowRight, CheckCircle2, Building2 } from 'lucide-react'
+import { ArrowRight, CheckCircle2 } from 'lucide-react'
 import { ImageSlideshow } from '../components/ImageSlideshow'
 
 export function HomePage() {
@@ -24,19 +24,19 @@ export function HomePage() {
         <div className="container-nets">
           <div style={{ display: 'grid', gridTemplateColumns: '1.15fr 1fr', gap: '3.5rem', alignItems: 'center' }}>
             <div>
-              <div className="overline-dark">SKILLUP LEARNING ACADEMY</div>
+              <div className="overline-dark">SKILLUP ACADEMY</div>
               <h1 className="text-d1" style={{ color: '#FFFFFF', marginBottom: '1.5rem' }}>
-                Empower Your Future with <span style={{ color: '#FFFFFF', fontWeight: 600 }}>Tech & Digital Skills.</span>
+                Empowering Talent. Transforming Careers. <span style={{ color: '#FFFFFF', fontWeight: 600 }}>Driving Digital Excellence.</span>
               </h1>
               <p style={{ fontSize: '1.125rem', color: 'rgba(255, 255, 255, 0.85)', marginBottom: '2.5rem', maxWidth: '560px' }}>
-                SkillUp Academy helps you master modern software development, UI/UX design, and digital tools to boost your career across <strong>Raji Rasaki Centre</strong> and <strong>CBT Centre</strong>.
+                SkillUp Academy equips individuals, professionals, businesses, and educational institutions with practical digital skills, globally recognized certifications, and a modern, secure Computer-Based Testing (CBT) centre.
               </p>
               <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
                 <NavLink to="/courses" className="btn-nets btn-nets-red">
-                  Get Started <ArrowRight size={16} />
+                  Explore Programs <ArrowRight size={16} />
                 </NavLink>
                 <NavLink to="/about" className="btn-nets btn-nets-outline-white">
-                  About Our CBT Centre
+                  About Our Ecosystem
                 </NavLink>
               </div>
 
@@ -52,16 +52,16 @@ export function HomePage() {
                 }}
               >
                 <div>
-                  <div style={{ fontSize: '2.25rem', fontWeight: 700, color: '#fff', fontFamily: 'var(--font-sans)' }}>500+</div>
-                  <div style={{ fontSize: '0.875rem', color: 'rgba(255, 255, 255, 0.7)' }}>Graduated Students</div>
+                  <div style={{ fontSize: '2.25rem', fontWeight: 700, color: '#fff', fontFamily: 'var(--font-sans)' }}>9</div>
+                  <div style={{ fontSize: '0.875rem', color: 'rgba(255, 255, 255, 0.7)' }}>Core Digital Programs</div>
                 </div>
                 <div>
-                  <div style={{ fontSize: '2.25rem', fontWeight: 700, color: 'var(--color-nets-red)', fontFamily: 'var(--font-sans)' }}>2</div>
-                  <div style={{ fontSize: '0.875rem', color: 'rgba(255, 255, 255, 0.7)' }}>Training Centers</div>
+                  <div style={{ fontSize: '2.25rem', fontWeight: 700, color: 'var(--color-nets-red)', fontFamily: 'var(--font-sans)' }}>5</div>
+                  <div style={{ fontSize: '0.875rem', color: 'rgba(255, 255, 255, 0.7)' }}>Service Pillars</div>
                 </div>
                 <div>
-                  <div style={{ fontSize: '2.25rem', fontWeight: 700, color: '#fff', fontFamily: 'var(--font-sans)' }}>95%</div>
-                  <div style={{ fontSize: '0.875rem', color: 'rgba(255, 255, 255, 0.7)' }}>Career Placement</div>
+                  <div style={{ fontSize: '2.25rem', fontWeight: 700, color: '#fff', fontFamily: 'var(--font-sans)' }}>2</div>
+                  <div style={{ fontSize: '0.875rem', color: 'rgba(255, 255, 255, 0.7)' }}>Training & CBT Hubs</div>
                 </div>
               </div>
             </div>
@@ -78,19 +78,19 @@ export function HomePage() {
         <div className="container-nets">
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '4rem', alignItems: 'center' }}>
             <div>
-              <div className="overline">PRACTICAL SKILLS</div>
+              <div className="overline">WELCOME TO OUR COMPANY</div>
               <h2 className="text-d2" style={{ color: 'var(--color-nets-navy)', marginBottom: '1.25rem' }}>
-                Empowering Your Growth
+                A Comprehensive Learning Ecosystem
               </h2>
               <p style={{ fontSize: '1.0625rem', color: 'var(--color-nets-text-2)', marginBottom: '1.25rem', lineHeight: 1.7 }}>
-                At SkillUp Academy, we help you build practical tech and digital skills that open doors to new career opportunities across our Raji Rasaki Centre and CBT Centre.
+                SkillUp Academy equips individuals, professionals, businesses, and educational institutions with the practical skills needed to thrive in today's digital economy.
               </p>
               <p style={{ fontSize: '1.0625rem', color: 'var(--color-nets-text-2)', marginBottom: '2rem', lineHeight: 1.7 }}>
-                Our hands-on bootcamps combine expert mentorship with real portfolio projects, giving you the confidence to excel in tech, design, and software engineering.
+                We bridge the gap between learning and employability with industry-relevant training, globally recognized certifications, and a modern, secure computer-based testing centre—making us a trusted partner for sustainable growth and measurable impact.
               </p>
               <div>
-                <NavLink to="/courses" className="btn-nets btn-nets-primary">
-                  Join Now <ArrowRight size={16} />
+                <NavLink to="/about" className="btn-nets btn-nets-primary">
+                  Learn About Us <ArrowRight size={16} />
                 </NavLink>
               </div>
             </div>
@@ -115,8 +115,8 @@ export function HomePage() {
                   textAlign: 'center'
                 }}
               >
-                <div style={{ fontSize: '2.5rem', fontWeight: 700, lineHeight: 1, color: '#fff' }}>500+</div>
-                <div style={{ fontSize: '0.875rem', color: 'rgba(255,255,255,0.8)', marginTop: '4px' }}>Graduated Students</div>
+                <div style={{ fontSize: '2.5rem', fontWeight: 700, lineHeight: 1, color: '#fff' }}>2026</div>
+                <div style={{ fontSize: '0.875rem', color: 'rgba(255,255,255,0.8)', marginTop: '4px' }}>Future-Ready Talent Ecosystem</div>
               </div>
             </div>
           </div>
@@ -127,12 +127,12 @@ export function HomePage() {
       <section className="section-py" style={{ background: 'var(--color-nets-light)', borderTop: '1px solid var(--color-nets-border)', borderBottom: '1px solid var(--color-nets-border)' }}>
         <div className="container-nets">
           <div style={{ textAlign: 'center', maxWidth: '680px', margin: '0 auto 3.5rem' }}>
-            <div className="overline" style={{ justifyContent: 'center' }}>SKILL PATHWAYS</div>
+            <div className="overline" style={{ justifyContent: 'center' }}>OUR OFFER</div>
             <h2 className="text-d3" style={{ color: 'var(--color-nets-text)', marginBottom: '0.75rem' }}>
-              Our Services & Programs
+              What We Do
             </h2>
             <p style={{ fontSize: '1.0625rem', color: 'var(--color-nets-text-2)' }}>
-              Focused courses designed to boost your career growth quickly and effectively.
+              Training, corporate learning, certification preparation, secure CBT, and IT talent outsourcing in one integrated ecosystem.
             </p>
           </div>
 
@@ -147,30 +147,37 @@ export function HomePage() {
 
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem' }}>
               <div className="card-nets" style={{ borderLeft: '3px solid var(--color-nets-navy)' }}>
-                <h3 style={{ fontSize: '1.125rem', fontWeight: 600, color: 'var(--color-nets-text)', marginBottom: '0.5rem' }}>Digital Marketing</h3>
+                <h3 style={{ fontSize: '1.125rem', fontWeight: 600, color: 'var(--color-nets-text)', marginBottom: '0.5rem' }}>Digital Skills Academy</h3>
                 <p style={{ fontSize: '0.875rem', color: 'var(--color-nets-text-2)' }}>
-                  Practical strategies in SEO, social media, and content marketing.
+                  Practical, instructor-led training across high-demand digital and technology disciplines.
                 </p>
               </div>
 
               <div className="card-nets" style={{ borderLeft: '3px solid var(--color-nets-navy)' }}>
-                <h3 style={{ fontSize: '1.125rem', fontWeight: 600, color: 'var(--color-nets-text)', marginBottom: '0.5rem' }}>Tech Skills</h3>
+                <h3 style={{ fontSize: '1.125rem', fontWeight: 600, color: 'var(--color-nets-text)', marginBottom: '0.5rem' }}>Corporate Learning & Workforce Development</h3>
                 <p style={{ fontSize: '0.875rem', color: 'var(--color-nets-text-2)' }}>
-                  Hands-on lessons in coding, development, and IT essentials.
+                  Customized corporate learning delivered on-site, virtually, or through hybrid models.
                 </p>
               </div>
 
               <div className="card-nets" style={{ borderLeft: '3px solid var(--color-nets-navy)' }}>
-                <h3 style={{ fontSize: '1.125rem', fontWeight: 600, color: 'var(--color-nets-text)', marginBottom: '0.5rem' }}>Design Courses</h3>
+                <h3 style={{ fontSize: '1.125rem', fontWeight: 600, color: 'var(--color-nets-text)', marginBottom: '0.5rem' }}>Professional Certification Preparation</h3>
                 <p style={{ fontSize: '0.875rem', color: 'var(--color-nets-text-2)' }}>
-                  Creative paths through UX, UI, and graphic design fundamentals.
+                  Preparation for globally recognized certifications that validate skills and improve employability.
                 </p>
               </div>
 
               <div className="card-nets" style={{ borderLeft: '3px solid var(--color-nets-red)' }}>
-                <h3 style={{ fontSize: '1.125rem', fontWeight: 600, color: 'var(--color-nets-text)', marginBottom: '0.5rem' }}>Safety Check-In</h3>
+                <h3 style={{ fontSize: '1.125rem', fontWeight: 600, color: 'var(--color-nets-text)', marginBottom: '0.5rem' }}>Computer-Based Testing (CBT) Services</h3>
                 <p style={{ fontSize: '0.875rem', color: 'var(--color-nets-text-2)' }}>
-                  Digital 6-digit PIN safety verification for daily student drop-off.
+                  A modern, secure testing centre meeting international standards for exams and assessments.
+                </p>
+              </div>
+
+              <div className="card-nets" style={{ gridColumn: '1 / -1', borderLeft: '3px solid var(--color-nets-navy)' }}>
+                <h3 style={{ fontSize: '1.125rem', fontWeight: 600, color: 'var(--color-nets-text)', marginBottom: '0.5rem' }}>IT Outsourcing & Technology Talent Solutions</h3>
+                <p style={{ fontSize: '0.875rem', color: 'var(--color-nets-text-2)' }}>
+                  We identify, train, assess, match, and support vetted IT professionals across IT support, data analytics, software development, ERP, cloud, and cybersecurity.
                 </p>
               </div>
             </div>
@@ -183,13 +190,19 @@ export function HomePage() {
         <div className="container-nets">
           <div style={{ display: 'grid', gridTemplateColumns: '1.2fr 1fr 1fr', gap: '2rem', alignItems: 'center' }}>
             <div>
-              <div className="overline-dark">FACILITY HIGHLIGHT</div>
-              <h2 className="text-d3" style={{ color: '#FFFFFF', marginBottom: '0.75rem' }}>Our CBT Centre</h2>
-              <p style={{ fontSize: '1.125rem', color: 'rgba(255,255,255,0.85)', marginBottom: '1.75rem' }}>
-                You didn’t come this far to stop.
+              <div className="overline-dark">CERTIFICATION & ASSESSMENT</div>
+              <h2 className="text-d3" style={{ color: '#FFFFFF', marginBottom: '0.75rem' }}>Certification & Secure CBT Centre</h2>
+              <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,0.85)', marginBottom: '1.25rem', lineHeight: 1.6 }}>
+                Trusted by leading organizations including WAEC, JAMB, NETS, TeKnowledge, IHS, Kingshouse Learning Centre, and Funmy Clothing for secure assessments and technology talent.
               </p>
+              <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '0.5rem', marginBottom: '1.75rem', fontSize: '0.875rem', color: 'rgba(255,255,255,0.85)' }}>
+                <li style={{ display: 'flex', alignItems: 'center', gap: '8px' }}><CheckCircle2 size={15} color="var(--color-nets-red)" /> Professional Certification Exams</li>
+                <li style={{ display: 'flex', alignItems: 'center', gap: '8px' }}><CheckCircle2 size={15} color="var(--color-nets-red)" /> Recruitment Assessments</li>
+                <li style={{ display: 'flex', alignItems: 'center', gap: '8px' }}><CheckCircle2 size={15} color="var(--color-nets-red)" /> Institutional Examinations</li>
+                <li style={{ display: 'flex', alignItems: 'center', gap: '8px' }}><CheckCircle2 size={15} color="var(--color-nets-red)" /> Corporate & Digital Skills Assessments</li>
+              </ul>
               <NavLink to="/about" className="btn-nets btn-nets-outline-white">
-                Explore Facilities <ArrowRight size={16} />
+                Explore Our Facilities <ArrowRight size={16} />
               </NavLink>
             </div>
 
@@ -220,12 +233,12 @@ export function HomePage() {
       {/* ── 5. SUBSCRIBE CTA BANNER ── */}
       <section className="section-py" style={{ background: 'var(--color-nets-navy)', color: '#FFFFFF', textAlign: 'center' }}>
         <div className="container-nets" style={{ maxWidth: '640px' }}>
-          <div className="overline-dark" style={{ justifyContent: 'center' }}>STAY CONNECTED</div>
+          <div className="overline-dark" style={{ justifyContent: 'center' }}>PARTNER WITH US</div>
           <h2 className="text-d3" style={{ color: '#FFFFFF', marginBottom: '0.75rem' }}>
-            Join SkillUp Today
+            Let's Build Future-Ready Talent Together
           </h2>
           <p style={{ fontSize: '1rem', color: 'rgba(255, 255, 255, 0.85)', marginBottom: '2rem' }}>
-            Get updates on new courses, upcoming bootcamps, and exclusive career tips.
+            Receive updates on upcoming Digital Skills cohorts, Corporate Training programs, and CBT assessment schedules.
           </p>
 
           {subscribed ? (

@@ -12,7 +12,6 @@ import { InstructorsPage } from './pages/InstructorsPage'
 import { AboutPage } from './pages/AboutPage'
 import { PricingPage } from './pages/PricingPage'
 import { ContactPage } from './pages/ContactPage'
-import { PuzzleProPage } from './pages/PuzzleProPage'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -23,12 +22,9 @@ function ScrollToTop() {
 }
 
 function MainLayout() {
-  const { pathname } = useLocation()
-  const isEmbedPage = pathname === '/puzzlepro'
-
   return (
     <div style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
-      {!isEmbedPage && <Header />}
+      <Header />
       <main style={{ flex: 1 }}>
         <Routes>
           <Route path="/" element={<HomePage />} />
@@ -38,11 +34,10 @@ function MainLayout() {
           <Route path="/about" element={<AboutPage />} />
           <Route path="/pricing" element={<PricingPage />} />
           <Route path="/contact" element={<ContactPage />} />
-          <Route path="/puzzlepro" element={<PuzzleProPage />} />
           <Route path="*" element={<HomePage />} />
         </Routes>
       </main>
-      {!isEmbedPage && <Footer />}
+      <Footer />
     </div>
   )
 }
